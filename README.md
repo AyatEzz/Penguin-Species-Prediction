@@ -57,6 +57,31 @@ Training classification models using the prepared dataset to predict penguin spe
 
 ### 6. Model Evaluation
 Evaluating model performance using appropriate classification metrics and comparing the obtained results.
+###
+## 📈 Model Performance & Evaluation
+
+Two Machine Learning classification models were implemented and evaluated:
+
+- Decision Tree Classifier
+- Logistic Regression
+
+### Performance Comparison
+
+| Evaluation Metric | Decision Tree | Logistic Regression |
+|---|---:|---:|
+| Training Accuracy | 97.45% | 99.64% |
+| Testing Accuracy | 97.10% | 98.55% |
+| Precision | 97.16% | 98.65% |
+| Recall | 97.10% | 98.55% |
+| F1-Score | 97.09% | 98.56% |
+
+### Results Analysis
+
+Both models achieved strong classification performance.
+
+Logistic Regression achieved the highest testing accuracy of 98.55%, with slightly better Precision and F1-score compared to Decision Tree.
+
+These results demonstrate the effectiveness of the implemented classification models in predicting penguin species.
 
 ## 📁 Repository Structure
 
